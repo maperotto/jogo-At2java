@@ -54,4 +54,5 @@ for (var k = 1; k <= quantidadeTermos; k++) {
 }
 
 console.log(exibicao.join(" + "));
-console.log("A soma e: " + soma);
+var somaTexto = String(soma).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+console.log("A soma e: " + somaTexto);
